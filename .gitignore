@@ -1,0 +1,22 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Run artifacts
+sample_project/outputs/
+outputs/
+
+# OS / editor junk
+.DS_Store
+__MACOSX/
+Thumbs.db
+.claude/
